@@ -1,0 +1,64 @@
+ body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee); /* Gradient background */
+    padding: 20px;
+  }
+
+  .joke-container {
+    background: rgba(255,255,255,0.95);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    transition: all 0.3s ease;
+  }
+
+  #funny {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #333;
+    word-wrap: break-word;
+  }
+
+  #refresh {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6b81;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 200px;
+  }
+
+  #refresh:hover {
+    background-color: #ff4757;
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 480px) {
+    #funny {
+      font-size: 1rem;
+    }
+    .joke-container {
+      padding: 30px 20px;
+    }
+    #refresh {
+      padding: 10px 20px;
+      font-size: 0.95rem;
+    }
+  }
+
+  #funny.fade {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
